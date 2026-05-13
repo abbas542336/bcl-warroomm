@@ -1,0 +1,17 @@
+{
+  "name": "BCL War Room",
+  "short_name": "BCL",
+  "description": "Bombay Champions League Operations Dashboard",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#B8962E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
